@@ -240,6 +240,17 @@
       "document": "sets/bafkreicirkrnwcpatxebjhoyak23vtgdqrrr2oufngtlikdkhqdt4ydncm.json",
       "approved": 22,
       "rejected": 2
+    },
+    {
+      "number": 23,
+      "cid": "bafkreibdxiu5ssbnwsue6w4wqblveuly2zcxh3psy4rucq7gvzs3si5dku",
+      "root": "5242034231492008012959596852471429117931095650914597773648215891910447620540",
+      "postedAt": "2026-11-26T16:24:00.000Z",
+      "block": 158202613,
+      "tx": "0xb1bbddd4ad37ec7f4083f6f8b104c8c2dbc314b72dd3aa211d365beccca5c650",
+      "document": "sets/bafkreibdxiu5ssbnwsue6w4wqblveuly2zcxh3psy4rucq7gvzs3si5dku.json",
+      "approved": 24,
+      "rejected": 2
     }
   ],
   "scannedTo": "155269482",
