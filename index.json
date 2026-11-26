@@ -218,6 +218,17 @@
       "document": "sets/bafkreif4auo67u3ebqzyh4rsuxvwnhrp6u7vdeh5uhyr7gkueb2sj24jxi.json",
       "approved": 20,
       "rejected": 2
+    },
+    {
+      "number": 21,
+      "cid": "bafkreiasrs5lkp7d4ztweriekany7foqqmicjfzhh62fs2cunis4h2uz6q",
+      "root": "13828110121767407446410345474719050510288162688767854164342675177110305013741",
+      "postedAt": "2026-11-26T09:49:00.000Z",
+      "block": 158100078,
+      "tx": "0x7c945b485411e5a1c79cebd5160507e418a3a47d090c7e5eaedefcace5e706dd",
+      "document": "sets/bafkreiasrs5lkp7d4ztweriekany7foqqmicjfzhh62fs2cunis4h2uz6q.json",
+      "approved": 21,
+      "rejected": 2
     }
   ],
   "scannedTo": "155269482",
