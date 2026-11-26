@@ -196,6 +196,17 @@
       "document": "sets/bafkreigijymrvcxbjgh2pvgdvgijmhg6xqtue56uashj4ophp7y4cmtroq.json",
       "approved": 18,
       "rejected": 2
+    },
+    {
+      "number": 19,
+      "cid": "bafkreiacbi5hhgx35yorc76qz4snbexeaygxqn3t73vgliti3hbym6vda4",
+      "root": "7363862059063193678915097150234473134993668902405995908283623306921869549774",
+      "postedAt": "2026-11-26T09:20:01.000Z",
+      "block": 158094868,
+      "tx": "0x113176543a4908f69101c4a4b79425e4662f628c76b3d4e732f373ba36cd5d0e",
+      "document": "sets/bafkreiacbi5hhgx35yorc76qz4snbexeaygxqn3t73vgliti3hbym6vda4.json",
+      "approved": 19,
+      "rejected": 2
     }
   ],
   "scannedTo": "155269482",
