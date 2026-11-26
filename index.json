@@ -229,6 +229,17 @@
       "document": "sets/bafkreiasrs5lkp7d4ztweriekany7foqqmicjfzhh62fs2cunis4h2uz6q.json",
       "approved": 21,
       "rejected": 2
+    },
+    {
+      "number": 22,
+      "cid": "bafkreicirkrnwcpatxebjhoyak23vtgdqrrr2oufngtlikdkhqdt4ydncm",
+      "root": "15853598496653522764432203685828801270257758574180062174966271242497964842534",
+      "postedAt": "2026-11-26T15:50:00.000Z",
+      "block": 158194717,
+      "tx": "0x035e2dc000b69aaff74f6088464fa9eecd8da7c00d7c90b912dd31f500c53e82",
+      "document": "sets/bafkreicirkrnwcpatxebjhoyak23vtgdqrrr2oufngtlikdkhqdt4ydncm.json",
+      "approved": 22,
+      "rejected": 2
     }
   ],
   "scannedTo": "155269482",
